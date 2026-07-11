@@ -89,8 +89,13 @@ If you do not agree to these terms, do not use, fork, clone, or distribute this 
 
 ## 📬 Reporting Issues
 
-If you discover a security issue, an unintended behavior, or a realistic potential for abuse in this code, please report it responsibly:
-- Open an issue on this repository's issue tracker, **or**
-- Contact the maintainer directly (see profile/contact info)
+This is a personal learning project, maintained by a student — not a
+production tool with a dedicated security team. That said, if you find
+a bug, unintended behavior, or a way this could be misused, I'd genuinely
+appreciate hearing about it:
 
-Please avoid publicly disclosing exploitable details until the maintainer has had a reasonable chance to respond.
+- Open an issue on this repo (for non-sensitive bugs), or
+- Email me directly at [oss.security.contact@gmail.com] for anything sensitive
+
+I'll do my best to respond within a week or two. If it's something I can't
+fix right away, I'll document it as a known limitation rather than ignore it.
