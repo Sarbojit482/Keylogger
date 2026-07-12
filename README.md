@@ -1,7 +1,7 @@
 # ⚠️ Disclaimer & Terms of Use — Keylogger Project
 
 **Last updated:** July 2026
-**License:** MIT (with additional use restrictions below) — see [`LICENSE`](./LICENSE)
+**License:** MIT. The guidelines below describe the intended use and project policy and do not modify the terms of the MIT License.
 **Primary jurisdiction of author:** India *(users elsewhere are responsible for their own local laws — see "Legal Responsibility" below)*
 
 ---
