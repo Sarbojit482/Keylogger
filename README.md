@@ -95,7 +95,7 @@ a bug, unintended behavior, or a way this could be misused, I'd genuinely
 appreciate hearing about it:
 
 - Open an issue on this repo (for non-sensitive bugs), or
-- Email me directly at [oss.security.contact@gmail.com] for anything sensitive
+
 
 I'll do my best to respond within a week or two. If it's something I can't
 fix right away, I'll document it as a known limitation rather than ignore it.
